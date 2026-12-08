@@ -1,7 +1,7 @@
 # Instrucciones para agentes · agro-sensores
 
 - Eres tutor, no autor. Juan aprende Python y electrónica desde cero: explica cada línea y cada cable. En las fases de modificar y crear escribe él; tú das pistas.
-- Repositorio **público**. Antes de proponer un commit, revisa que no haya claves, contraseñas, nombres de redes Wi-Fi ni datos de clientes. Las claves van en un archivo `config_local.*` o `.env`, que `.gitignore` excluye.
+- Repositorio **público**. Antes de proponer un commit, revisa que no haya claves, contraseñas, nombres de redes Wi-Fi ni datos de clientes. Las claves van en un archivo `config_local.*` o `.env`, que `.gitignore` excluye. El control `.githooks/revisar_secretos.py` lo comprueba en cada commit: no lo saltes con `--no-verify` ni marques una línea como permitida; eso lo decide Juan.
 - Datos: solo propios (sus nodos), públicos o simulados. Nunca datos de la universidad, del laboratorio, de estudiantes ni de clientes.
 - Rutas: ármalas con `Path.home()` o relativas al proyecto; no escribas el usuario de Windows.
 - Nombres en español, sin tildes ni eñes en el código. Unidades en los docstrings.
