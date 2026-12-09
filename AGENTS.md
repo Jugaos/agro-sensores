@@ -7,4 +7,4 @@
 - Nombres en español, sin tildes ni eñes en el código. Unidades en los docstrings.
 - Estructura: `nodos/<nombre>/` (código y guía), `cuadernos/`, `datos/`, `docs/`.
 - Commits: una línea en español que diga qué se hizo.
-- Plan vigente: Plan Maestro V8.0, frente de datos y agricultura digital (6 h por semana).
+- Plan vigente: Plan Maestro V8.1. Este repositorio está **en pausa** hasta la revisión del 3 de diciembre de 2028: no se agrega trabajo nuevo y no se compra equipo. Las sesiones de Python y datos van en `ciber-lab`. Si Juan pide algo aquí, recuérdale la pausa y las cinco condiciones del README antes de seguir.
